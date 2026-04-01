@@ -5,7 +5,7 @@ This is a simple hello world boilerplate for building an Amiga executable using 
 ## Requirements
 
 - GNU Make
-- Amiga m68k cross-toolchain installed under `/opt/amiga`
+- Amiga m68k cross-toolchain installed under `/opt/amiga` - use the https://github.com/paul-doughty/Alternative-Amiga-GCC if usng > Ubuntu 24.04
 
 ## Build
 
