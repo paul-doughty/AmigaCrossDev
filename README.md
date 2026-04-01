@@ -13,7 +13,9 @@ This is a simple hello world boilerplate for building an Amiga executable using 
 make
 ```
 
-This will compile `src/main.c` into `helloworld.exe`.
+This will compile `src/main.c` into `build/helloworld.exe`.
+
+The build runs an automatic post-build tidy step to remove intermediate object files.
 
 ## Clean
 
@@ -29,12 +31,6 @@ make tidy
 
 Removes only object files.
 
-## Clean
-
-```sh
-make clean
-```
-
 ## Output
 
-- `menace.exe`
+- `build/helloworld.exe`

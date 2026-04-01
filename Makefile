@@ -33,7 +33,8 @@ C_OBJS = $(BUILD_DIR)/main.o
 OBJS = $(C_OBJS)
 
 # Default target
-all: $(TARGET)
+all: $(BUILD_DIR)/$(TARGET)
+	@$(MAKE) post_build_tidy
 
 $(TARGET): $(BUILD_DIR)/$(TARGET)
 
@@ -47,6 +48,9 @@ $(BUILD_DIR)/main.o: $(SRC_DIR)/main.c | $(BUILD_DIR)
 $(BUILD_DIR):
 	mkdir -p $(BUILD_DIR)
 
+# Post-build tidy target
+post_build_tidy: tidy
+
 # Clean target
 tidy:
 	$(RM) $(OBJS)
@@ -55,4 +59,4 @@ clean: tidy
 	$(RM) $(BUILD_DIR)/$(TARGET)
 	rmdir --ignore-fail-on-non-empty $(BUILD_DIR) 2>/dev/null || true
 
-.PHONY: all clean tidy
+.PHONY: all clean tidy post_build_tidy
