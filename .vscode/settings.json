@@ -1,0 +1,24 @@
+{
+  "C_Cpp.default.compilerPath": "/opt/amiga/bin/m68k-amigaos-g++",
+  "C_Cpp.default.intelliSenseMode": "linux-gcc-x64",
+  "C_Cpp.default.cStandard": "c11",
+  "C_Cpp.default.cppStandard": "c++11",
+  "C_Cpp.default.defines": [
+    "__AMIGA__"
+  ],
+  "C_Cpp.default.includePath": [
+    "${workspaceFolder}/src",
+    "/opt/amiga/include/SDL",
+    "/opt/amiga/include",
+    "/opt/amiga/lib/gcc/m68k-amigaos/6.5.0b/include/c++",
+    "/opt/amiga/lib/gcc/m68k-amigaos/6.5.0b/include/c++/m68k-amigaos",
+    "/opt/amiga/lib/gcc/m68k-amigaos/6.5.0b/include/c++/backward",
+    "/opt/amiga/lib/gcc/m68k-amigaos/6.5.0b/include",
+    "/opt/amiga/m68k-amigaos/ndk-include",
+    "/opt/amiga/m68k-amigaos/sys-include",
+    "/opt/amiga/m68k-amigaos/include"
+  ],
+  "terminal.integrated.env.linux": {
+    "PATH": "/opt/amiga/bin:${env:PATH}"
+  }
+}

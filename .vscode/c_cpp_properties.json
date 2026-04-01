@@ -1,0 +1,51 @@
+{
+  "version": 4,
+  "configurations": [
+    {
+      "name": "Amiga GCC",
+      "compilerPath": "/opt/amiga/bin/m68k-amigaos-g++",
+      "intelliSenseMode": "linux-gcc-x64",
+      "cStandard": "c11",
+      "cppStandard": "c++11",
+      "defines": [
+        "__AMIGA__"
+      ],
+      "includePath": [
+        "${workspaceFolder}/src",
+        "/opt/amiga/include/SDL",
+        "/opt/amiga/include",
+        "/opt/amiga/lib/gcc/m68k-amigaos/6.5.0b/include/c++",
+        "/opt/amiga/lib/gcc/m68k-amigaos/6.5.0b/include/c++/m68k-amigaos",
+        "/opt/amiga/lib/gcc/m68k-amigaos/6.5.0b/include/c++/backward",
+        "/opt/amiga/lib/gcc/m68k-amigaos/6.5.0b/include",
+        "/opt/amiga/m68k-amigaos/ndk-include",
+        "/opt/amiga/m68k-amigaos/sys-include",
+        "/opt/amiga/m68k-amigaos/include"
+      ],
+      "browse": {
+        "path": [
+          "${workspaceFolder}/src",
+          "/opt/amiga/include/SDL",
+          "/opt/amiga/include",
+          "/opt/amiga/lib/gcc/m68k-amigaos/6.5.0b/include/c++",
+          "/opt/amiga/lib/gcc/m68k-amigaos/6.5.0b/include/c++/m68k-amigaos",
+          "/opt/amiga/lib/gcc/m68k-amigaos/6.5.0b/include/c++/backward",
+          "/opt/amiga/lib/gcc/m68k-amigaos/6.5.0b/include",
+          "/opt/amiga/m68k-amigaos/ndk-include",
+          "/opt/amiga/m68k-amigaos/sys-include",
+          "/opt/amiga/m68k-amigaos/include"
+        ],
+        "limitSymbolsToIncludedHeaders": true
+      },
+      "compilerArgs": [
+        "-Isrc",
+        "-I/opt/amiga/include/SDL",
+        "-D__AMIGA__",
+        "-m68060",
+        "-m68881",
+        "-noixemul",
+        "-std=c++11"
+      ]
+    }
+  ]
+}
